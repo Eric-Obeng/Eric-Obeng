@@ -66,6 +66,8 @@ Full-stack Engineer with a deep passion for building exceptional, user-centric d
 
 </div>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Eric-Obeng&theme=0)](https://git-wrapped.com/profiles/Eric-Obeng)
+
 <br />
 
 [![wakatime](https://wakatime.com/badge/user/d88c6df6-e7bd-44fb-a393-4d92f92d7a01.svg)](https://wakatime.com/@d88c6df6-e7bd-44fb-a393-4d92f92d7a01)
